@@ -1,0 +1,15 @@
+info:
+  name: OSRM - Ruta
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: https://router.project-osrm.org/route/v1/driving/-71.515773,-16.414005;-71.553179,-16.4065
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

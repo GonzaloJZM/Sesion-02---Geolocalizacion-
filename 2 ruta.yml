@@ -1,0 +1,28 @@
+info:
+  name: 2 ruta
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: http://localhost:3000/api/ruta?oLat=-16.406733&oLon=-71.547324&dLat=-16.390490&dLon=-71.546254
+  params:
+    - name: oLat
+      value: "-16.406733"
+      type: query
+    - name: oLon
+      value: "-71.547324"
+      type: query
+    - name: dLat
+      value: "-16.390490"
+      type: query
+    - name: dLon
+      value: "-71.546254"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
